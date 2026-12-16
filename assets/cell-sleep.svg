@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="388" viewBox="0 0 1120 388" role="img" aria-labelledby="title desc">
+  <title id="title">When can station B sleep?</title>
+  <desc id="desc">Two snapshots from a simplified 5G lab. On the left, one phone is connected to B, so B must stay awake. On the right, only A has connected phones, so the controller can check whether B may sleep.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.1" fill="#27485f"/>
+    </pattern>
+    <g id="mast" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-33 71H33M-23 71 0 0 23 71M-19 60 11 34H-11L19 60Z"/>
+      <circle cy="-2" r="7" fill="currentColor"/>
+    </g>
+    <g id="on">
+      <use xlink:href="#mast"/>
+      <path d="M-17 -19Q-32 -2 -17 15M17 -19Q32 -2 17 15M-30 -31Q-54 -2 -30 27M30 -31Q54 -2 30 27" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="phone" stroke="currentColor" stroke-width="3.5">
+      <rect x="-12" y="-20" width="24" height="41" rx="5" fill="#102539"/>
+      <path d="M-3 14h6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="1120" height="388" rx="20" fill="#0c2032"/>
+  <rect x="13" y="74" width="1094" height="210" fill="url(#grid)"/>
+  <path d="M560 28V360" stroke="#355165" stroke-width="2"/>
+  <g fill="#f4f8fb" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-size="28" font-weight="bold">
+      <text x="280" y="52">B has to stay on</text>
+      <text x="840" y="52">B may be able to sleep</text>
+    </g>
+    <g fill="none" stroke-dasharray="5 8" stroke-linecap="round" stroke-width="3.5">
+      <path d="M150 134 84 243M150 134 218 243M710 134 644 243M710 134 778 243" stroke="#72dacf"/>
+      <path d="M410 134 475 243" stroke="#ffbd78"/>
+    </g>
+    <g color="#72dacf">
+      <use xlink:href="#on" x="150" y="134"/>
+      <use xlink:href="#on" x="710" y="134"/>
+      <use xlink:href="#phone" x="84" y="243"/>
+      <use xlink:href="#phone" x="218" y="243"/>
+      <use xlink:href="#phone" x="644" y="243"/>
+      <use xlink:href="#phone" x="778" y="243"/>
+    </g>
+    <g color="#ffbd78">
+      <use xlink:href="#on" x="410" y="134"/>
+      <use xlink:href="#phone" x="475" y="243"/>
+    </g>
+    <use xlink:href="#mast" color="#98adbf" x="970" y="134"/>
+    <g font-weight="bold" font-size="22">
+      <text x="150" y="251" fill="#72dacf">A</text>
+      <text x="410" y="251" fill="#ffbd78">B</text>
+      <text x="710" y="251" fill="#72dacf">A</text>
+      <text x="970" y="251" fill="#bfceda">B</text>
+    </g>
+    <g font-size="23" fill="#dbe7ef">
+      <text x="280" y="316">One phone is still connected to B.</text>
+      <text x="280" y="348">Even an idle phone counts.</text>
+      <text x="840" y="316">No phones are connected to B.</text>
+      <text x="840" y="348">Next, check the load on A.</text>
+    </g>
+  </g>
+</svg>
