@@ -75,15 +75,28 @@ That's two to four runs per situation, 74 short runs in total, 70 of them valid.
 
 This is not a MAC scheduler: it chooses a station and doesn't divide up the radio. In our lab the phone is steered from outside. A real network would need another way, such as redirection.
 
-## My part
+## Who did what
 
-I worked on this in a team of four. My work covers:
+We're a team of four, and each of us leads one area. This is how my work fits in.
 
-- the simulated 5G lab with Open5GS and UERANSIM
-- monitoring with Prometheus and Grafana, and the estimated power model
-- the controller that puts the second station to sleep
-- the dashboard, from the FastAPI backend to the React pages
-- the Smart Scheduler, its test runs and the comparison
+**What I lead**
+
+- **Network monitoring:** Prometheus, Grafana, alerts and the live network map
+- **Dashboard:** the React pages and the FastAPI backend
+- **System integration:** making the network, the monitoring, the forecasts and the controller work as one system
+- **Smart Scheduler:** the station choice for new phones, its test runs and the comparison
+
+**What I contributed to the first prototype**
+
+I put together the first version in which everything worked together. It included early versions of parts that teammates lead, such as the controller, the power estimate, the AI and the 5G network. For the controller, I worked on the sleep rules and safety checks from our team plan. It isn't my work alone.
+
+**How the final work is divided**
+
+I lead monitoring, the dashboard, the integration and the scheduler. My teammates lead the controller, the AI, and the 5G network with its traffic. The report, the slides and the demo belong to all of us.
+
+**How AI tools were used**
+
+I built the prototype, the dashboard and the scheduler with Claude Code, an AI coding assistant. It wrote most of the code and tests, and the first drafts of the documents, including this page. I set the goals and limits, decided which experiments to run and which results count as final, and approved what we published.
 
 ## Built with
 
