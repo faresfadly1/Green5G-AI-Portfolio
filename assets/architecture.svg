@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="636" viewBox="0 0 1120 636" role="img" aria-labelledby="title desc">
+<title id="title">How the parts work together</title>
+<desc id="desc">The simulated 5G network sends measurements to Prometheus. Forecasts use them. The smart scheduler picks a station when a phone wants to join. The energy controller puts station B to sleep or wakes it, with safety checks. The dashboard shows everything.</desc>
+<rect width="1120" height="636" rx="20" fill="#0c2032"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#bfceda"/></marker><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#72dacf"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffbd78"/></marker></defs>
+<rect x="30" y="30" width="330" height="500" rx="16" fill="none" stroke="#355165" stroke-width="1.5"/>
+<text x="50" y="64" font-size="20" fill="#bfceda" text-anchor="start" font-weight="bold">Simulated 5G network</text>
+<rect x="400" y="30" width="300" height="500" rx="16" fill="none" stroke="#355165" stroke-width="1.5"/>
+<text x="420" y="64" font-size="20" fill="#bfceda" text-anchor="start" font-weight="bold">Measure and predict</text>
+<rect x="740" y="30" width="350" height="500" rx="16" fill="none" stroke="#355165" stroke-width="1.5"/>
+<text x="760" y="64" font-size="20" fill="#bfceda" text-anchor="start" font-weight="bold">Decide, act, check</text>
+<rect x="50" y="90" width="290" height="84" rx="12" fill="#102b41" stroke="#355165" stroke-width="2.5"/>
+<text x="195.0" y="129.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">5G core</text>
+<text x="195.0" y="153.0" font-size="16.5" fill="#bfceda" text-anchor="middle">Open5GS</text>
+<rect x="50" y="226" width="135" height="92" rx="12" fill="#102b41" stroke="#72dacf" stroke-width="2.5"/>
+<text x="117.5" y="269.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Station A</text>
+<text x="117.5" y="293.0" font-size="16.5" fill="#bfceda" text-anchor="middle">always on</text>
+<rect x="205" y="226" width="135" height="92" rx="12" fill="#102b41" stroke="#ffbd78" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="272.5" y="269.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Station B</text>
+<text x="272.5" y="293.0" font-size="16.5" fill="#bfceda" text-anchor="middle">can sleep</text>
+<rect x="50" y="384" width="180" height="92" rx="12" fill="#102b41" stroke="#355165" stroke-width="2.5"/>
+<text x="140.0" y="427.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">9 phones</text>
+<text x="140.0" y="451.0" font-size="16.5" fill="#bfceda" text-anchor="middle">never moved</text>
+<rect x="250" y="384" width="90" height="92" rx="12" fill="#102b41" stroke="#ffbd78" stroke-width="2.5"/>
+<text x="295.0" y="427.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">New</text>
+<text x="295.0" y="451.0" font-size="16.5" fill="#bfceda" text-anchor="middle">phone</text>
+<path d="M117 226V176" stroke="#bfceda" stroke-width="2.5" fill="none"/>
+<path d="M272 226V176" stroke="#bfceda" stroke-width="2.5" fill="none"/>
+<path d="M117 384V320" stroke="#bfceda" stroke-width="2.5" fill="none"/>
+<path d="M172 384L238 320" stroke="#bfceda" stroke-width="2.5" fill="none"/>
+<rect x="420" y="90" width="240" height="100" rx="12" fill="#102b41" stroke="#355165" stroke-width="2.5"/>
+<text x="540.0" y="126.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Prometheus</text>
+<text x="540.0" y="150.0" font-size="16.5" fill="#bfceda" text-anchor="middle">load, phones, delay,</text>
+<text x="540.0" y="172.0" font-size="16.5" fill="#bfceda" text-anchor="middle">estimated power</text>
+<rect x="420" y="250" width="240" height="92" rx="12" fill="#102b41" stroke="#355165" stroke-width="2.5"/>
+<text x="540.0" y="293.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Traffic forecasts</text>
+<text x="540.0" y="317.0" font-size="16.5" fill="#bfceda" text-anchor="middle">network and each station</text>
+<rect x="420" y="402" width="240" height="92" rx="12" fill="#102b41" stroke="#355165" stroke-width="2.5"/>
+<text x="540.0" y="445.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Dashboard</text>
+<text x="540.0" y="469.0" font-size="16.5" fill="#bfceda" text-anchor="middle">React, FastAPI, Grafana</text>
+<rect x="760" y="90" width="310" height="176" rx="12" fill="#102b41" stroke="#ffbd78" stroke-width="2.5"/>
+<text x="915.0" y="142.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Smart scheduler</text>
+<text x="915.0" y="166.0" font-size="16.5" fill="#bfceda" text-anchor="middle">when a phone wants to join:</text>
+<text x="915.0" y="188.0" font-size="16.5" fill="#bfceda" text-anchor="middle">score both stations,</text>
+<text x="915.0" y="210.0" font-size="16.5" fill="#bfceda" text-anchor="middle">explain the choice,</text>
+<text x="915.0" y="232.0" font-size="16.5" fill="#bfceda" text-anchor="middle">then read where it really is</text>
+<rect x="760" y="318" width="310" height="176" rx="12" fill="#102b41" stroke="#72dacf" stroke-width="2.5"/>
+<text x="915.0" y="370.0" font-size="21" fill="#f4f8fb" text-anchor="middle" font-weight="bold">Energy controller</text>
+<text x="915.0" y="394.0" font-size="16.5" fill="#bfceda" text-anchor="middle">every 15 seconds:</text>
+<text x="915.0" y="416.0" font-size="16.5" fill="#bfceda" text-anchor="middle">rules, or forecast and CP-SAT.</text>
+<text x="915.0" y="438.0" font-size="16.5" fill="#bfceda" text-anchor="middle">A safety check blocks</text>
+<text x="915.0" y="460.0" font-size="16.5" fill="#bfceda" text-anchor="middle">or undoes risky changes</text>
+<path d="M340 132H414" fill="none" stroke="#bfceda" stroke-width="3" marker-end="url(#g)"/>
+<path d="M520 190V244" fill="none" stroke="#bfceda" stroke-width="3" marker-end="url(#g)"/>
+<path d="M590 250V196" fill="none" stroke="#bfceda" stroke-width="3" marker-end="url(#g)"/>
+<path d="M660 116H754" fill="none" stroke="#bfceda" stroke-width="3" marker-end="url(#g)"/>
+<path d="M660 146H722V360" fill="none" stroke="#bfceda" stroke-width="3"/>
+<path d="M721 360H754" fill="none" stroke="#bfceda" stroke-width="3" marker-end="url(#g)"/>
+<path d="M1070 178H1104V566H295V482" fill="none" stroke="#ffbd78" stroke-width="3" marker-end="url(#b)"/>
+<path d="M915 494V592H385V272H346" fill="none" stroke="#72dacf" stroke-width="3" marker-end="url(#a)"/>
+<path d="M400 372H550" stroke="none"/>
+<path d="M660 176H686V448H666" fill="none" stroke="#bfceda" stroke-width="3" marker-end="url(#g)"/>
+<text x="402" y="556" font-size="17" fill="#ffbd78" text-anchor="start">start it on the chosen station</text>
+<text x="402" y="616" font-size="17" fill="#72dacf" text-anchor="start">sleep or wake</text>
+</g>
+</svg>
