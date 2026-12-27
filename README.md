@@ -8,6 +8,19 @@ We built a complete 5G network in software, measured it, and tried simple rules 
 
 *Everything here was tested in simulation. The phones and the radio are simulated, and power, load and capacity are estimates. No real base station was used.*
 
+## What is real and what is simulated
+
+| Part | Status |
+| --- | --- |
+| 5G core software (Open5GS), signalling and data traffic | Real software, running in containers |
+| Base stations, phones and radio | **Simulated** with UERANSIM, without radio waves |
+| Traffic, load, packet loss and time to join | Measured in the lab, with traffic that we generated |
+| Power, energy savings and cell capacity | **Estimated** with a model, not measured with a meter |
+| Forecasts, optimizer, controller and dashboard | Real code, tested only in this lab |
+| Behaviour in a live mobile network | **Not tested** |
+
+A saving of about 30% here means 30% of the *estimated* energy of two *simulated* stations. It says nothing yet about the bill of a real operator.
+
 ## What it does
 
 - **Runs a 5G lab:** an Open5GS core, two simulated base stations and ten simulated phones
